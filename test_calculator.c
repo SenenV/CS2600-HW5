@@ -42,6 +42,10 @@ void test_multiply_positive_numbers(void){
     TEST_ASSERT_EQUAL(36, multiply(6, 6));
 }
 
+void test_divide_positive_numbers(void){
+    TEST_ASSERT_EQUAL(3, divide(6,2));
+}
+
 
 int main(void){
     UNITY_BEGIN();
@@ -55,6 +59,8 @@ int main(void){
     RUN_TEST(test_subtract_positive_numbers);
 
     RUN_TEST(test_multiply_positive_numbers);
+
+    RUN_TEST(test_divide_positive_numbers);
 
 
     return UNITY_END();
